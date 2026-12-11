@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مشغل نَدى | غسيل وكوي واستلام من البيت</title>
+<meta name="description" content="مشغل نَدى للغسيل والكوي: أسعار بالقطعة، استلام وتسليم من البيت، وبطانيات وسجاد. اطلب استلام من الموقع والطلب يوصل على واتساب. نموذج تجريبي.">
+<meta name="theme-color" content="#0f3b34">
+<meta property="og:title" content="مشغل نَدى | غسيل وكوي واستلام من البيت">
+<meta property="og:image" content="img/hero.jpg">
+<script>document.documentElement.className+=" js";</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f3b34'/%3E%3Ctext x='32' y='45' font-size='32' text-anchor='middle' fill='%23e6c27a' font-family='sans-serif'%3E%D9%86%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f5ef;--bg2:#0f3b34;--panel:#fff;--ink:#152420;--muted:#5d6b66;--muted2:#8b9791;
+ --line:rgba(21,36,32,.12);--line2:rgba(21,36,32,.2);--brand:#0f3b34;--gold:#c9a227;--gold2:#e6c27a;
+ --r:18px;--shadow:0 22px 50px -30px rgba(15,59,52,.45);--wrap:1120px}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Cairo",system-ui,sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+body.locked{overflow:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 18px}
+.topbar{position:fixed;inset:0 0 auto 0;z-index:60;transition:.2s}
+.topbar.solid{background:rgba(15,59,52,.94);backdrop-filter:blur(14px);box-shadow:0 10px 30px -24px rgba(0,0,0,.6)}
+.tb{display:flex;align-items:center;gap:14px;height:70px;color:#fff}
+.brand{display:flex;align-items:center;gap:10px}
+.brand .mk{width:40px;height:40px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(150deg,var(--gold2),var(--gold));color:#0f3b34;font-weight:900;font-size:20px}
+.brand .bt{display:flex;flex-direction:column;line-height:1.15}
+.brand .bt b{font-size:19px;font-weight:900}
+.brand small{font-size:10.5px;color:#a9c2bc;font-weight:600}
+.nav{display:flex;gap:2px;margin-inline-start:auto}
+.nav a{padding:9px 13px;border-radius:999px;font-size:14.5px;font-weight:700;color:#cfe0dc}
+.nav a:hover{background:rgba(255,255,255,.1);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:14px;padding:13px 22px;font-size:15.5px;font-weight:800;border:1px solid transparent;transition:.18s;white-space:nowrap}
+.btn svg{width:19px;height:19px}
+.btn-gold{background:linear-gradient(160deg,var(--gold2),var(--gold));color:#0f3b34;box-shadow:0 16px 32px -18px rgba(201,162,39,.9)}
+.btn-gold:hover{transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.28);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.18)}
+.btn-dark{background:var(--bg2);color:#fff}
+.btn-dark:hover{transform:translateY(-2px)}
+.btn-block{width:100%}
+.hero{position:relative;min-height:clamp(560px,86vh,820px);display:flex;align-items:center;padding:110px 0 60px;overflow:hidden;color:#fff}
+.hero-bg{position:absolute;inset:0;background:url("img/hero.jpg") center/cover no-repeat}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,38,33,.86),rgba(9,38,33,.55) 45%,rgba(9,38,33,.92))}
+.hero-in{position:relative;z-index:2}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;padding:7px 15px;border-radius:999px;border:1px solid rgba(230,194,122,.5);background:rgba(230,194,122,.14);color:var(--gold2);font-size:12.8px;font-weight:800;margin-bottom:16px}
+.hero h1{font-size:clamp(31px,4.8vw,56px);line-height:1.18;margin:0 0 14px;font-weight:900;letter-spacing:-.6px;max-width:17ch}
+.hero h1 em{font-style:normal;color:var(--gold2)}
+.hero p{font-size:clamp(15px,1.7vw,18.5px);color:#d5e3df;max-width:56ch;margin:0 0 24px;line-height:1.85}
+.hero-cta{display:flex;gap:11px;flex-wrap:wrap;margin-bottom:24px}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:13px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);font-size:13px;font-weight:700;color:#e4eeeb;white-space:nowrap}
+.chip b{color:var(--gold2)}
+.demo-note{display:flex;gap:10px;margin-top:20px;max-width:620px;padding:12px 15px;border-radius:14px;background:rgba(255,255,255,.08);border:1px dashed rgba(255,255,255,.25);font-size:12.6px;color:#c9dad5;line-height:1.7}
+.sec{padding:66px 0}
+.shead{max-width:640px;margin-bottom:26px}
+.shead .kick{display:block;font-size:12.4px;font-weight:900;letter-spacing:1.3px;color:#9a7c17;margin-bottom:6px}
+.shead h2{font-size:clamp(24px,3.2vw,35px);margin:0 0 8px;font-weight:900;letter-spacing:-.4px}
+.shead p{margin:0;color:var(--muted);font-size:15.2px;line-height:1.85}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.scard{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:20px;transition:.2s}
+.scard:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#dfd4bb}
+.scard .ico{width:44px;height:44px;border-radius:13px;background:#eef2ee;color:var(--brand);display:grid;place-items:center;margin-bottom:12px}
+.scard .ico svg{width:22px;height:22px}
+.scard h3{margin:0 0 6px;font-size:16.5px;font-weight:800}
+.scard p{margin:0 0 12px;color:var(--muted);font-size:13.6px;line-height:1.75}
+.scard .p{font-size:15px;font-weight:900;color:#9a7c17}
+.scard .p small{font-size:12.5px;color:var(--muted2);font-weight:700}
+.plist{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-top:18px}
+.prow{display:flex;justify-content:space-between;gap:12px;padding:13px 18px;border-bottom:1px solid var(--line);font-size:14.6px}
+.prow:last-child{border-bottom:none}
+.prow span{color:var(--muted);font-size:13px}
+.prow b{white-space:nowrap}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:18px;position:relative}
+.step .n{width:30px;height:30px;border-radius:9px;background:var(--bg2);color:var(--gold2);display:grid;place-items:center;font-weight:900;font-size:14px;margin-bottom:10px}
+.step h3{margin:0 0 5px;font-size:15.5px;font-weight:800}
+.step p{margin:0;color:var(--muted);font-size:13.4px;line-height:1.7}
+.formwrap{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+.fcard{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:var(--shadow)}
+.field{margin-bottom:12px}
+.field label{display:block;font-size:12.7px;font-weight:800;margin-bottom:5px;color:#33443f}
+.field input,.field textarea,.field select{width:100%;border-radius:12px;border:1px solid var(--line2);background:#fdfcf9;color:var(--ink);font-family:inherit;font-size:14.5px;padding:11px 12px}
+.field textarea{min-height:72px;resize:vertical}
+.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,162,39,.18)}
+.field .err{display:none;color:#c0392b;font-size:11.8px;font-weight:800;margin-top:4px}
+.field.bad input,.field.bad textarea,.field.bad select{border-color:#c0392b}
+.field.bad .err{display:block}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+.seg button{padding:10px;border-radius:12px;border:1px solid var(--line2);background:#fdfcf9;color:var(--muted);font-weight:800;font-size:13.2px}
+.seg button.on{background:#eef2ee;border-color:var(--brand);color:var(--brand)}
+.okbox{background:#eef6f0;border:1px solid #bfe0c8;border-radius:14px;padding:14px;font-size:13.6px;color:#1d5b3c;font-weight:700;line-height:1.8}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+.about .pic{border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.about .pic img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.about h2{font-size:clamp(23px,3vw,32px);margin:0 0 12px;font-weight:900}
+.about p{color:var(--muted);font-size:15px;line-height:1.9;margin:0 0 14px}
+.feats{list-style:none;margin:0;padding:0;display:grid;gap:11px}
+.feats li{display:flex;gap:11px;font-size:14.4px}
+.feats .tick{width:25px;height:25px;border-radius:8px;background:#eef2ee;color:var(--brand);display:grid;place-items:center;flex:0 0 auto;margin-top:2px}
+.feats .tick svg{width:15px;height:15px}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;border:1px solid var(--line)}
+.rev{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.rcard{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px}
+.rcard .st{color:#c9a227;letter-spacing:1px;font-size:13px;margin-bottom:6px}
+.rcard p{margin:0 0 12px;font-size:14.3px;line-height:1.85}
+.rcard b{font-size:13.4px}
+.faq{display:grid;gap:10px;max-width:800px}
+.faq details{background:var(--panel);border:1px solid var(--line);border-radius:14px}
+.faq summary{cursor:pointer;padding:15px 17px;font-weight:800;font-size:14.8px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:#9a7c17;font-size:20px;font-weight:700;transition:.2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin:0;padding:0 17px 15px;color:var(--muted);font-size:13.8px;line-height:1.8}
+.contact{background:var(--bg2);color:#fff}
+.contact .shead h2{color:#fff}
+.contact .shead .kick{color:var(--gold2)}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.cline{display:flex;gap:12px;margin-bottom:16px}
+.cline .ico{width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.1);display:grid;place-items:center;color:var(--gold2);flex:0 0 auto}
+.cline .ico svg{width:19px;height:19px}
+.cline b{display:block;font-size:14.4px}
+.cline span{color:#b9ccc7;font-size:13.4px}
+.hours{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:18px}
+.hours div{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:14px}
+.hours div:last-child{border:none}
+footer{background:#0a2b26;color:#9db3ae;padding:24px 0;font-size:12.6px}
+.fgrid{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
+.fgrid p{margin:0;max-width:60ch;line-height:1.7}
+.fab{position:fixed;inset-block-end:20px;inset-inline-end:20px;z-index:70;display:flex;align-items:center;gap:8px;background:#1f9d55;color:#fff;border-radius:999px;padding:12px 17px;font-weight:800;font-size:13.6px;box-shadow:0 18px 36px -16px rgba(31,157,85,.85)}
+.fab svg{width:20px;height:20px}
+.js [data-rv]{opacity:0;transform:translateY(20px);transition:opacity .55s,transform .55s}
+.js [data-rv].in{opacity:1;transform:none}
+@media(max-width:900px){.formwrap,.about,.cgrid{grid-template-columns:1fr}.about .pic{order:-1}.nav{display:none}}
+@media(max-width:640px){.sec{padding:46px 0}.hero{padding:94px 0 40px}.tb{height:60px}.brand .bt b{font-size:17px}.brand .mk{width:35px;height:35px;font-size:18px}.fab{inset-block-end:14px;inset-inline-end:14px;padding:11px 14px;font-size:12.8px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.js [data-rv]{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="topbar" id="topbar">
+  <div class="wrap tb">
+    <a class="brand" href="#top"><span class="mk">ن</span><span class="bt"><b>نَدى</b><small>مشغل غسيل وكوي</small></span></a>
+    <nav class="nav"><a href="#services">الخدمات</a><a href="#prices">الأسعار</a><a href="#how">بنشتغل إزاي</a><a href="#order">اطلب استلام</a><a href="#contact">تواصل</a></nav>
+    <a class="btn btn-gold" href="#order" style="margin-inline-start:14px">اطلب استلام</a>
+  </div>
+</div>
+
+<header class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="wrap hero-in">
+    <span class="eyebrow">استلام وتسليم من البيت · بدون حد أدنى</span>
+    <h1>هدومك نضيفة ومكوّية، <em>من غير ما تتحرك</em>.</h1>
+    <p>مشغل نَدى بيغسل ويكوي بالقطعة، ويستلم من باب بيتك ويسلّم في نفس اليوم أو اليوم اللي بعده. اختار الخدمة، اكتب عنوانك، وإحنا نكلمك على واتساب.</p>
+    <div class="hero-cta">
+      <a class="btn btn-gold" href="#order"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3 7h13l4 4v6h-3"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg> اطلب استلام دلوقتي</a>
+      <a class="btn btn-ghost" href="#prices">شوف الأسعار</a>
+    </div>
+    <div class="chips">
+      <span class="chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> استلام <b>٩ ص – ٧ م</b></span>
+      <span class="chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg> كوي بالقطعة <b>من ٥ جنيه</b></span>
+      <span class="chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg> استلام مجاني <b>فوق ٨٠ جنيه</b></span>
+    </div>
+    <div class="demo-note">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" style="flex:0 0 auto;margin-top:3px"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
+      <span><b>نموذج تجريبي:</b> الاسم والأسعار والعنوان من عندنا عشان تشوف الشكل. مفيش مشغل حقيقي ولا طلب بيتبعت من الصفحة دي، والصور توضيحية مولّدة.</span>
+    </div>
+  </div>
+</header>
+
+<section id="services" class="sec">
+  <div class="wrap">
+    <div class="shead" data-rv><span class="kick">الخدمات</span><h2>بنعمل إيه</h2><p>كل خدمة بسعر مكتوب ووقت تسليم واضح. مفيش مفاجآت في الآخر.</p></div>
+    <div class="svc">
+      <div class="scard" data-rv><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="4" y="3" width="16" height="18" rx="3"/><circle cx="12" cy="14" r="4.2"/><path d="M8 6.5h.01M11 6.5h.01"/></svg></div><h3>غسيل وكوي بالقطعة</h3><p>قمصان وبناطيل وهدوم عادية، غسيل منفصل ودرجة حرارة على حسب نوع القماش.</p><div class="p">من ٥ جنيه <small>للقطعة</small></div></div>
+      <div class="scard" data-rv><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 7h16v13H4z"/><path d="M7 4h10"/><path d="M8 11h8"/></svg></div><h3>كوي بس</h3><p>لو الهدوم مغسولة عندك، بنكويها ونرجّعها معلّقة وجاهزة.</p><div class="p">من ٥ جنيه <small>للقطعة</small></div></div>
+      <div class="scard" data-rv><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 8h18v10H3z"/><path d="M6 8V6h12v2"/></svg></div><h3>بطانيات وأغطية</h3><p>غسيل عميق وتجفيف كامل، وتغليف في كيس محكم.</p><div class="p">من ٤٠ جنيه <small>للبطانية</small></div></div>
+      <div class="scard" data-rv><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h10M7 13h6"/></svg></div><h3>سجاد وموكيت</h3><p>تنضيف بالبخار وتعطير، والتسليم بعد يومين على الأكثر.</p><div class="p">من ٣٥ جنيه <small>للمتر</small></div></div>
+    </div>
+    <div class="plist" data-rv id="prices">
+      <div class="prow"><div>قميص / بلوزة <span>غسيل وكوي</span></div><b>١٥ جنيه</b></div>
+      <div class="prow"><div>بنطلون <span>غسيل وكوي</span></div><b>٢٠ جنيه</b></div>
+      <div class="prow"><div>تيشيرت <span>غسيل وكوي</span></div><b>١٢ جنيه</b></div>
+      <div class="prow"><div>كوي فقط (قطعة) <span>بدون غسيل</span></div><b>٥ جنيه</b></div>
+      <div class="prow"><div>بدلة / جاكيت <span>تنضيف جاف</span></div><b>٦٠ جنيه</b></div>
+      <div class="prow"><div>بطانية <span>غسيل وتجفيف وتغليف</span></div><b>٤٠ جنيه</b></div>
+      <div class="prow"><div>مفرش سرير (طقم) <span>غسيل وكوي</span></div><b>٣٥ جنيه</b></div>
+      <div class="prow"><div>سجادة <span>بالمتر المربع</span></div><b>٣٥ جنيه</b></div>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="sec" style="background:#f1efe7">
+  <div class="wrap">
+    <div class="shead" data-rv><span class="kick">بنشتغل إزاي</span><h2>٤ خطوات وخلاص</h2><p>مش محتاج تنزل ولا تلف على المشغل.</p></div>
+    <div class="steps">
+      <div class="step" data-rv><div class="n">١</div><h3>اطلب استلام</h3><p>اختار اليوم والوقت اللي يناسبك من الفورم تحت.</p></div>
+      <div class="step" data-rv><div class="n">٢</div><h3>بنستلم من البيت</h3><p>مندوب بيعد الهدوم قدامك ويكتب لك إيصال بالعدد.</p></div>
+      <div class="step" data-rv><div class="n">٣</div><h3>غسيل وكوي</h3><p>كل حاجة بتتغسل لوحدها، والكوي على البخار.</p></div>
+      <div class="step" data-rv><div class="n">٤</div><h3>نسلّم ونستلم الفلوس</h3><p>التسليم في نفس اليوم أو اليوم اللي بعده، والدفع عند التسليم.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="order" class="sec">
+  <div class="wrap formwrap">
+    <div data-rv>
+      <span class="kick" style="font-size:12.4px;font-weight:900;letter-spacing:1.3px;color:#9a7c17">اطلب استلام</span>
+      <h2 style="font-size:clamp(23px,3vw,33px);margin:0 0 12px;font-weight:900">احجز استلام من بيتك</h2>
+      <p style="color:var(--muted);font-size:15px;line-height:1.9;margin:0 0 16px">اكتب بياناتك والخدمة اللي محتاجها، والطلب هيتبعت لنا على واتساب ونكلمك نأكد الميعاد.</p>
+      <ul class="feats">
+        <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg></span><div><b>استلام مجاني</b> لأي طلب فوق ٨٠ جنيه</div></li>
+        <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg></span><div><b>إيصال بالعدد</b> قبل ما الهدوم تسيب البيت</div></li>
+        <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg></span><div><b>الدفع عند التسليم</b> كاش أو فودافون كاش</div></li>
+      </ul>
+    </div>
+    <div class="fcard" data-rv id="formCard">
+      <div class="seg" id="segSrv"><button data-srv="غسيل وكوي" class="on">غسيل وكوي</button><button data-srv="كوي فقط">كوي فقط</button></div>
+      <div class="field" id="f-name"><label for="nname">الاسم</label><input id="nname" placeholder="اسمك إيه؟"><div class="err">اكتب اسمك (٣ حروف على الأقل)</div></div>
+      <div class="field" id="f-phone"><label for="nphone">الموبايل</label><input id="nphone" inputmode="tel" placeholder="01xxxxxxxxx"><div class="err">رقم مصري صحيح من ١١ رقم</div></div>
+      <div class="field" id="f-addr"><label for="naddr">العنوان</label><textarea id="naddr" placeholder="الشارع، علامة مميزة، رقم العمارة والدور"></textarea><div class="err">اكتب عنوان واضح (١٠ حروف على الأقل)</div></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+        <div class="field"><label for="nday">يوم الاستلام</label><select id="nday"></select></div>
+        <div class="field"><label for="ntime">الوقت</label><select id="ntime"><option>٩ – ١٢ الصبح</option><option>١٢ – ٣ العصر</option><option>٣ – ٧ بالليل</option></select></div>
+      </div>
+      <div class="field"><label for="nnote">حاجات معينة؟ (اختياري)</label><input id="nnote" placeholder="مثال: بدلة للتنضيف الجاف + ٦ قمصان"></div>
+      <button class="btn btn-dark btn-block" id="sendBtn">ابعت الطلب على واتساب</button>
+      <div class="okbox hide" id="okbox" style="margin-top:12px"></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="background:#f1efe7">
+  <div class="wrap about">
+    <div data-rv>
+      <span class="kick" style="font-size:12.4px;font-weight:900;letter-spacing:1.3px;color:#9a7c17">عننا</span>
+      <h2>مشغل صغير، وشغل متظبط</h2>
+      <p>نَدى بدأ بمغسلة صغيرة في طهطا، وبقى بيخدم بيوت كتير في البلد. كل قطعة بتتسجل بالعدد قبل ما تسيب البيت، وكل حاجة بتتغسل لوحدها عشان مفيش لون بيسيح على التاني.</p>
+      <p>بنستخدم منظفات لطيفة على القماش، والكوي بالبخار بدل المكوى السخنة اللي بتحرق القماش.</p>
+      <div class="gal">
+        <img src="img/fold.jpg" alt="هدوم مطوية" loading="lazy">
+        <img src="img/iron.jpg" alt="كوي بالبخار" loading="lazy">
+        <img src="img/machines.jpg" alt="غسالات المشغل" loading="lazy">
+      </div>
+    </div>
+    <div data-rv>
+      <div class="rev">
+        <div class="rcard"><div class="st">★★★★★</div><p>الهدوم رجعت مكوية أحسن من المحل اللي جنبنا، والمندوب جه في نفس الميعاد.</p><b>أم يوسف</b></div>
+        <div class="rcard"><div class="st">★★★★★</div><p>أول مرة أسلّم بطانية للمشغل وترجع نضيفة كده. سعرها معقول.</p><b>أستاذ هشام</b></div>
+        <div class="rcard"><div class="st">★★★★☆</div><p>الشغل نضيف، بس نفسي يبقوا ياخدوا طلبات لحد ٨ بالليل.</p><b>منى ع.</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="shead" data-rv><span class="kick">أسئلة</span><h2>أسئلة بتتكرر</h2></div>
+    <div class="faq">
+      <details data-rv open><summary>بتستلموا من فين؟</summary><p>داخل طهطا وأطرافها. لو بعيد شوية، كلّمنا ونشوف.</p></details>
+      <details data-rv><summary>الطلب بياخد قد إيه؟</summary><p>غسيل وكوي في نفس اليوم لو الاستلام قبل ١٢ الضهر، وغير كده اليوم اللي بعده. السجاد بياخد يومين.</p></details>
+      <details data-rv><summary>لو حاجة تلفت أو ضاعت؟</summary><p>كل قطعة مسجلة بالعدد في الإيصال. لو حصل أي مشكلة بنعوّض بقيمة القطعة.</p></details>
+      <details data-rv><summary>بتغسلوا حاجات صوف أو حرير؟</summary><p>أيوه، بس بنغسلها على برنامج خاص. قولنا في الملاحظات عشان منخلطها مع الغسيل العادي.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="sec contact">
+  <div class="wrap cgrid">
+    <div data-rv>
+      <span class="kick" style="font-size:12.4px;font-weight:900;letter-spacing:1.3px;color:var(--gold2)">تواصل</span>
+      <h2 style="font-size:clamp(23px,3vw,33px);margin:0 0 16px;font-weight:900">هتلاقينا هنا</h2>
+      <div class="cline"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 21s-7-4.5-7-10a4.5 4.5 0 0 1 7-3.7A4.5 4.5 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg></span><div><b>المشغل</b><span>شارع الجمهورية، طهطا — الدور الأرضي</span></div></div>
+      <div class="cline"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z"/></svg></span><div><b>واتساب</b><span dir="ltr" style="display:inline-block">010 0000 0000</span> · رقم تجريبي</div></div>
+      <a class="btn btn-gold" style="margin-top:6px" href="https://wa.me/201000000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%BA%D8%B3%D9%8A%D9%84" target="_blank" rel="noopener">كلّمنا على واتساب</a>
+    </div>
+    <div data-rv>
+      <div class="hours">
+        <div><span>السبت – الخميس</span><b>٩ ص – ٧ م</b></div>
+        <div><span>الجمعة</span><b>٢ م – ٧ م</b></div>
+        <div><span>الاستلام من البيت</span><b>٩ ص – ٦ م</b></div>
+        <div><span>التسليم</span><b>لحد ٩ م</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap fgrid">
+    <div><b style="color:#e6c27a">مشغل نَدى</b><p>نموذج تجريبي لموقع صفحة تعريفية، معمول عشان تشوف الشكل والطلب بيشتغل إزاي. الاسم والأسعار والعنوان تجريبية، والصور توضيحية مولّدة بالذكاء الاصطناعي. © ٢٠٢٦</p></div>
+    <div style="display:flex;gap:14px"><a href="#services">الخدمات</a><a href="#prices">الأسعار</a><a href="#order">اطلب</a></div>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/201000000000" target="_blank" rel="noopener" aria-label="كلّمنا على واتساب"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.6-.1a11 11 0 0 1-4.6-3.3c-.8-1-1.3-2.1-1.4-2.6-.1-.5 0-1 .2-1.4.2-.3.5-.7.8-.8.2-.1.4-.1.6 0l.9 1.6c.1.2 0 .4-.1.5l-.5.6c-.1.1-.2.3-.1.5.3.6 1.5 1.9 2.4 2.3.2.1.4.1.5-.1l.6-.7c.1-.2.3-.2.5-.1l1.6.8c.2.1.3.2.3.4 0 .3 0 .8-.4 1.2z"/></svg> اسألنا</a>
+
+<script>
+(function(){
+"use strict";
+var WA="201000000000";
+var $=function(s){return document.querySelector(s)};
+var $$=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+var srv="غسيل وكوي";
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]})}
+var DAYS=["النهاردة","بكرة","بعد بكرة"];
+function fillDays(){
+  var sel=$("#nday"),d=new Date();
+  var names=["الأحد","الاتنين","التلات","الأربع","الخميس","الجمعة","السبت"];
+  sel.innerHTML="";
+  for(var i=0;i<7;i++){
+    var dt=new Date(d.getTime()+i*86400000);
+    var lbl=(i<3?DAYS[i]+" — ":"")+names[dt.getDay()]+" "+dt.getDate()+"/"+(dt.getMonth()+1);
+    var o=document.createElement("option");o.value=lbl;o.textContent=lbl;sel.appendChild(o);
+  }
+}
+function validate(){
+  var ok=true;
+  [["f-name",$("#nname").value.trim().length>=3],["f-phone",/^01[0125]\d{8}$/.test($("#nphone").value.replace(/\s|-/g,""))],["f-addr",$("#naddr").value.trim().length>=10]].forEach(function(p){
+    var el=$("#"+p[0]);if(el){el.classList.toggle("bad",!p[1]);if(!p[1])ok=false}});
+  if(!ok){var b=$(".field.bad");if(b)b.scrollIntoView({block:"center",behavior:"smooth"})}
+  return ok;
+}
+function send(){
+  if(!validate())return;
+  var msg=["*طلب استلام — مشغل نَدى*","————————————",
+   "الخدمة: "+srv,
+   "الاسم: "+$("#nname").value.trim(),
+   "الموبايل: "+$("#nphone").value.replace(/\s|-/g,""),
+   "العنوان: "+$("#naddr").value.trim(),
+   "يوم الاستلام: "+$("#nday").value,
+   "الوقت: "+$("#ntime").value];
+  var note=$("#nnote").value.trim();
+  if(note)msg.push("ملاحظات: "+note);
+  msg.push("————————————","الدفع عند التسليم");
+  var text=msg.join("\n");
+  window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(text),"_blank","noopener");
+  var box=$("#okbox");
+  box.innerHTML="تم تجهيز الطلب على واتساب. لو الصفحة مفتحتش، <a href=\"https://wa.me/"+WA+"?text="+encodeURIComponent(text)+"\" target=\"_blank\" rel=\"noopener\" style=\"color:#1d5b3c;text-decoration:underline\">دوس هنا</a>.";
+  box.classList.remove("hide");
+}
+document.addEventListener("click",function(e){
+  var t=e.target;
+  if(t.closest("[data-srv]")){
+    srv=t.closest("[data-srv]").getAttribute("data-srv");
+    $$("#segSrv button").forEach(function(b){b.classList.toggle("on",b===t.closest("[data-srv]"))});return;
+  }
+  if(t.id==="sendBtn"){send();return}
+});
+window.addEventListener("scroll",function(){$("#topbar").classList.toggle("solid",window.scrollY>30)},{passive:true});
+var io;
+function observe(){
+  if(!("IntersectionObserver"in window)){$$("[data-rv]").forEach(function(e){e.classList.add("in")});return}
+  io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{rootMargin:"0px 0px -8% 0px",threshold:.06});
+  $$("[data-rv]").forEach(function(e){io.observe(e)});
+}
+fillDays();observe();
+})();
+</script>
+
+</body>
+</html>
